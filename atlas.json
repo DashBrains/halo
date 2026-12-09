@@ -1,0 +1,22 @@
+{
+  "schema": 2,
+  "packs": {
+    "core": "1.2.0",
+    "git-hygiene": "1.0.0",
+    "typescript": "1.1.0",
+    "react": "1.0.0",
+    "component-library": "1.0.0"
+  },
+  "disabled": {
+    "core": [
+      "Prototypes and shipping",
+      "Data and security"
+    ],
+    "react": [
+      "Remote data"
+    ],
+    "component-library": [
+      "Consumer integration"
+    ]
+  }
+}
