@@ -15,3 +15,9 @@ vite.config.ts
 .husky/
 .git/
 .commitlintrc.json
+.atlas/
+.gitattributes
+AGENTS.md
+CLAUDE.md
+atlas.json
+atlas.lock.json
